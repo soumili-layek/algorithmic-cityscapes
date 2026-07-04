@@ -1,0 +1,9 @@
+# External dependencies that must be installed into Blender's bundled
+# Python interpreter (NOT your system Python). See README.md ->
+# "Installing pip packages into Blender's Python" for instructions.
+#
+# `bpy` is intentionally NOT listed here: it ships with Blender itself
+# and cannot be installed via pip for standalone use.
+
+numpy>=1.24,<3.0
+matplotlib>=3.7,<4.0

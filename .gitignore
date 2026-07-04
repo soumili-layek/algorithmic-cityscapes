@@ -1,0 +1,38 @@
+# --- Blender ---
+*.blend1
+*.blend2
+*.blend3
+*.blend@
+*.blend_archive
+blender_debug_output.txt
+
+# --- Generated output ---
+output/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+*.egg
+.Python
+build/
+dist/
+
+# --- Virtual environments ---
+venv/
+env/
+.venv/
+ENV/
+
+# --- Editors / OS cruft ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Testing / tooling caches ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
